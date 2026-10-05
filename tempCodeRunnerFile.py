@@ -1,0 +1,1 @@
+data["chats"][self.loadedChatIndex] = chat

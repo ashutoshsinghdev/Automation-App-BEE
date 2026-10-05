@@ -1,0 +1,25 @@
+2026/07/25-17:53:10.224 bc8 Reusing MANIFEST D:\programming files\phython\BEE\bee_profile\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/07/25-17:53:10.224 bc8 Recovering log #145
+2026/07/25-17:53:10.241 bc8 Reusing old log D:\programming files\phython\BEE\bee_profile\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000145.log 
+2026/07/25-17:53:17.922 4cd0 Level-0 table #156: started
+2026/07/25-17:53:17.934 4cd0 Level-0 table #156: 1102938 bytes OK
+2026/07/25-17:53:17.935 4cd0 Delete type=0 #145
+2026/07/25-17:53:17.953 2508 Compacting 1@1 + 8@2 files
+2026/07/25-17:53:17.992 2508 Generated table #157@1: 54384 keys, 2216502 bytes
+2026/07/25-17:53:18.011 2508 Generated table #158@1: 19919 keys, 2169338 bytes
+2026/07/25-17:53:18.021 2508 Generated table #159@1: 1332 keys, 2136458 bytes
+2026/07/25-17:53:18.039 2508 Generated table #160@1: 11162 keys, 2181619 bytes
+2026/07/25-17:53:18.070 2508 Generated table #161@1: 25138 keys, 2247082 bytes
+2026/07/25-17:53:18.102 2508 Generated table #162@1: 70625 keys, 2211300 bytes
+2026/07/25-17:53:18.114 2508 Generated table #163@1: 26563 keys, 798349 bytes
+2026/07/25-17:53:18.114 2508 Compacted 1@1 + 8@2 files => 13960648 bytes
+2026/07/25-17:53:18.115 2508 compacted to: files[ 0 0 7 0 0 0 0 ]
+2026/07/25-17:53:18.115 2508 Delete type=2 #98
+2026/07/25-17:53:18.115 2508 Delete type=2 #147
+2026/07/25-17:53:18.115 2508 Delete type=2 #148
+2026/07/25-17:53:18.115 2508 Delete type=2 #149
+2026/07/25-17:53:18.115 2508 Delete type=2 #150
+2026/07/25-17:53:18.115 2508 Delete type=2 #151
+2026/07/25-17:53:18.115 2508 Delete type=2 #152
+2026/07/25-17:53:18.115 2508 Delete type=2 #153
+2026/07/25-17:53:18.115 2508 Delete type=2 #156
